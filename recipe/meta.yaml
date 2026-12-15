@@ -1,5 +1,5 @@
 {% set name = "ndx-pose" %}
-{% set version = "0.4.0" %}
+{% set version = "0.4.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ndx_pose-{{ version }}.tar.gz
-  sha256: 5c5aaf5d56cd612e21bfee0841a14406f1414673f05d549e02170fc86e2aa75f
+  sha256: dc24688d5f28aca6c281628d401dcdd6cc481b0a9c15a4f6fc25b0fecad71875
 
 build:
   noarch: python
